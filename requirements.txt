@@ -1,0 +1,9 @@
+pandas
+neo4j
+python-dotenv
+gradio
+openai
+langchain
+langchain-openai
+langchain-neo4j
+langchain-community
